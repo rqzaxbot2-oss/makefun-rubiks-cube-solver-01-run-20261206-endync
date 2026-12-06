@@ -912,7 +912,7 @@ const moveName = (m) => FACES[(m / 3) | 0] + ['', '2', "'"][m % 3];
 
 const IN_DIR = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const OUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
-const WORK_BUDGET = 150000000;
+const WORK_BUDGET = 135000000;
 
 initAll();
 const ids = readdirSync(IN_DIR).sort();
